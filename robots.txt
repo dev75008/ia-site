@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://actuia.duckdns.org/sitemap.xml

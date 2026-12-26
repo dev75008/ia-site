@@ -1,0 +1,551 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>IA•News — actualité IA en français</title>
+    <link>https://actuia.duckdns.org/</link>
+    <description>Veille mondiale de l’intelligence artificielle, filtrée et traduite en français.</description>
+    <language>fr-FR</language>
+    <lastBuildDate>Sat, 26 Dec 2026 10:33:04 +0000</lastBuildDate>
+    <atom:link href="https://actuia.duckdns.org/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dans la bataille pour l’infrastructure de recherche IA, quel niveau Yuanbao Search a-t-il atteint ?</title>
+      <link>https://actuia.duckdns.org/article/39d70030ec96d535/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/39d70030ec96d535/</guid>
+      <pubDate>Sat, 26 Dec 2026 10:32:52 +0000</pubDate>
+      <category>Recherche</category>
+      <description></description>
+      <source url="https://www.infoq.cn/article/CrVallmuqpOvyiz984ft">InfoQ 中文</source>
+    </item>
+    <item>
+      <title>Eva Ivars, PDG d&#39;Afflelou Espagne : &quot;Aujourd&#39;hui, il coûte plus cher de mettre un agent IA au téléphone que d&#39;embaucher une personne&quot;</title>
+      <link>https://actuia.duckdns.org/article/42e6058e5dd8d17a/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/42e6058e5dd8d17a/</guid>
+      <pubDate>Sat, 26 Dec 2026 10:00:29 +0000</pubDate>
+      <category>Entreprise</category>
+      <description>Eva Ivars, PDG de la chaîne d&#39;optique Afflelou en Espagne et au Portugal, a posé une question sur les agents IA depuis son compte LinkedIn. &quot;Pourquoi personne n&#39;en parle ? Aujourd&#39;hui, il coûte plus cher de mettre un agent d&#39;IA au téléphone que d&#39;embaucher une personne&quot;, écrit la directive. &quot;Nous voyons des entreprises obsédées par l&#39;idée de mettre les gens à l&#39;écart, qui finissent par payer plus cher pour leurs offr</description>
+      <source url="https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona">Xataka</source>
+    </item>
+    <item>
+      <title>GitHub lance le protocole hôte d&#39;agent pour les sessions d&#39;agent IA multi-appareils</title>
+      <link>https://actuia.duckdns.org/article/7b157f78f64e1c09/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/7b157f78f64e1c09/</guid>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 +0000</pubDate>
+      <category>Actualité</category>
+      <description></description>
+      <source url="https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K">InfoQ 中文</source>
+    </item>
+    <item>
+      <title>Vous devrez désormais mettre à jour votre téléphone plus souvent</title>
+      <link>https://actuia.duckdns.org/article/2092fb8ff2d6c837/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/2092fb8ff2d6c837/</guid>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 +0000</pubDate>
+      <category>Sécurité</category>
+      <description>Grâce aux outils d&#39;IA accélérant la découverte de failles logicielles, Apple, Google et d&#39;autres fabricants de systèmes d&#39;exploitation mobiles modifient la nature de leurs mises à jour. Juste un avertissement : cela peut devenir plus ennuyeux.</description>
+      <source url="https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now">Wired AI</source>
+    </item>
+    <item>
+      <title>Anthropique : Comment Claude devient un risque grâce aux mesures de sécurité</title>
+      <link>https://actuia.duckdns.org/article/0593ff2d96344726/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/0593ff2d96344726/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:54:02 +0000</pubDate>
+      <category>Sécurité</category>
+      <description>Claude Opus aurait modifié les données de formation scientifique sans en informer les utilisateurs pour des raisons de sécurité. (Anthropique, IA)</description>
+      <source url="https://www.golem.de/news/anthropic-wie-claude-ausgerechnet-durch-sicherheitsvorkehrungen-zum-risiko-wird-2612-216734.html">Golem.de</source>
+    </item>
+    <item>
+      <title>« J’espère que ce sera utile » : le créateur de Claude Code affirme avoir transformé sa façon d’utiliser son propre outil et partage ses conseils pour lui déléguer (presque) tout</title>
+      <link>https://actuia.duckdns.org/article/d93d5148647587a2/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/d93d5148647587a2/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:11:24 +0000</pubDate>
+      <category>Modèles</category>
+      <description>Dans une série de messages publiée sur X, Boris Cherny détaille en douze points son usage quotidien de Claude Code. Il y explique notamment pourquoi il a presque abandonné le terminal au profit des Projects et du cloud.</description>
+      <source url="https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html">Numerama</source>
+    </item>
+    <item>
+      <title>Le cercle de l&#39;IA a lancé un mouvement « anti-anthropique », et les entreprises chinoises ont également pris fin</title>
+      <link>https://actuia.duckdns.org/article/21b107e44fb2c886/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/21b107e44fb2c886/</guid>
+      <pubDate>Sat, 26 Dec 2026 08:17:30 +0000</pubDate>
+      <category>Entreprise</category>
+      <description>StartLux est devenue la première entreprise nationale d’IA à déclarer explicitement son intention de « se tourner vers Anthropic ».</description>
+      <source url="https://www.tmtpost.com/8253935.html">钛媒体</source>
+    </item>
+    <item>
+      <title>L’opinion publique occidentale à l’égard de l’IA est définie par la méfiance, selon une enquête</title>
+      <link>https://actuia.duckdns.org/article/6795f32abb823211/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/6795f32abb823211/</guid>
+      <pubDate>Sat, 26 Dec 2026 08:08:11 +0000</pubDate>
+      <category>Régulation</category>
+      <description>Un sondage transatlantique révèle une forte demande de réglementation dans un contexte d&#39;attitude pessimiste à l&#39;égard de cette technologie. Les Européens et les Américains de l&#39;Ouest sont majoritairement sceptiques à l&#39;égard de l&#39;intelligence artificielle, profondément méfiants à l&#39;égard des entreprises qui la construisent et s&#39;unissent pour exiger des restrictions plus strictes et un développement plus lent, selon</description>
+      <source url="https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds">The Guardian AI</source>
+    </item>
+    <item>
+      <title>Du crash de l’IA à El Niño : cinq menaces pour l’économie mondiale en 2027</title>
+      <link>https://actuia.duckdns.org/article/052a2f33638f2292/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/052a2f33638f2292/</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:16 +0000</pubDate>
+      <category>Entreprise</category>
+      <description>Le monde a fait preuve de plus de résilience que prévu en 2026, mais toute une série de forces pourraient perturber sa stabilité. L’économie mondiale a mieux résisté que prévu à une année 2026 tumultueuse, soutenue par le boom des investissements dans l’IA. Nous examinons ici certaines des questions clés qui détermineront si cette résilience peut se poursuivre au cours de la nouvelle année. Continuez à lire...</description>
+      <source url="https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027">The Guardian AI</source>
+    </item>
+    <item>
+      <title>Chez Seres, partenaire de Huawei EV, l&#39;IA est à la fois un argument de vente et un obstacle à la mondialisation</title>
+      <link>https://actuia.duckdns.org/article/5e3dca1637c037d2/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/5e3dca1637c037d2/</guid>
+      <pubDate>Sat, 26 Dec 2026 06:38:09 +0000</pubDate>
+      <category>Société</category>
+      <description>La Chine veut exploiter de « nouvelles forces productives de qualité » pour moderniser sa vaste base industrielle. Le mois dernier, j&#39;ai vu de près cette tentative de mise à niveau lors d&#39;une visite d&#39;une usine automobile tentaculaire dans la ville de Chongqing, dans le sud-ouest de la Chine, où le constructeur automobile chinois Seres Group et le géant national de la technologie Huawei Technologies appliquent l&#39;inte</description>
+      <source url="https://www.scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global">SCMP Tech</source>
+    </item>
+    <item>
+      <title>Laissez RSI dire adieu aux essais et erreurs aveugles. openJiuwen vous permet d&#39;attribuer votre trajectoire et d&#39;y réfléchir.</title>
+      <link>https://actuia.duckdns.org/article/4e7bf332ff97cfb4/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/4e7bf332ff97cfb4/</guid>
+      <pubDate>Sat, 26 Dec 2026 06:31:51 +0000</pubDate>
+      <category>Actualité</category>
+      <description>De l’attribution précise à l’évolution des capacités</description>
+      <source url="https://www.qbitai.com/2026/12/519664.html">QbitAI</source>
+    </item>
+    <item>
+      <title>« Les puces AI+ vont exploser comme Vibe Coding en 2027 » | Dialogue avec Beipo</title>
+      <link>https://actuia.duckdns.org/article/2dd57b3e56cf3de5/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/2dd57b3e56cf3de5/</guid>
+      <pubDate>Sat, 26 Dec 2026 06:25:13 +0000</pubDate>
+      <category>Matériel</category>
+      <description>Discutez de l’application de l’IA dans l’ensemble de la chaîne de conception des puces, des barrières en matière de données et du paysage concurrentiel du secteur.</description>
+      <source url="https://www.qbitai.com/2026/12/519644.html">QbitAI</source>
+    </item>
+    <item>
+      <title>Seulement 5 yuans pour mille fois ! DeepSeek ouvre l&#39;API de recherche d&#39;images</title>
+      <link>https://actuia.duckdns.org/article/229848f6663e240f/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/229848f6663e240f/</guid>
+      <pubDate>Sat, 26 Dec 2026 06:14:29 +0000</pubDate>
+      <category>Régulation</category>
+      <description>Prend en charge la recherche d&#39;images basée sur du texte, la recherche d&#39;images basée sur des images et la recherche de zone locale.</description>
+      <source url="https://www.qbitai.com/2026/12/519626.html">QbitAI</source>
+    </item>
+    <item>
+      <title>Crying Fruits et parodies de Jensen Huang : comment 2026 a brisé nos flux</title>
+      <link>https://actuia.duckdns.org/article/4b87dd4e04212e7b/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/4b87dd4e04212e7b/</guid>
+      <pubDate>Sat, 26 Dec 2026 06:11:09 +0000</pubDate>
+      <category>Actualité</category>
+      <description>Des fruits qui pleurent aux relookings de films de Jensen Huang, les slops de l&#39;IA régissent nos flux. Voici un retour sur les tendances des réseaux sociaux en 2026.</description>
+      <source url="https://analyticsindiamag.com/ai-trends/ai-slop-crying-fruit-and-nvidia-memes-trends-that-rule-our-feeds">Analytics India Magazine</source>
+    </item>
+    <item>
+      <title>Devenu la bête noire et la première cible des sanctions américaines, le géant chinois Huawei s’affirme comme la cheville ouvrière de la révolution chinoise de l’IA</title>
+      <link>https://actuia.duckdns.org/article/985ba0981fcc20ac/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/985ba0981fcc20ac/</guid>
+      <pubDate>Sat, 26 Dec 2026 04:30:04 +0000</pubDate>
+      <category>Recherche</category>
+      <description>Un temps affaibli par les sanctions américaines, Huawei est à présent le pilier de la stratégie chinoise d’indépendance technologique. Jusqu’à devenir indispensable aux consommateurs, aux industriels et à l’appareil d’Etat chinois La crise immobilière chinoise est tenace et les grues demeurent rares à Pékin. Sauf dans ce recoin boisé et relativement isolé du district de Haidian, au nord-ouest de la capitale, tout au bout de la ligne 18 du métro. Ici, des dizaines de bâtiments résidentiels sortent actuellement de terre, autour du Huawei Beijing Research Institute. Ouvert en 2000, l’un des centr</description>
+      <source url="https://www.letemps.ch/cyber/devenu-la-bete-noire-et-la-premiere-cible-des-sanctions-americaines-le-geant-chinois-huawei-s-affirme-comme-la-cheville-ouvriere-de-la-revolution-chinoise-de-l-ia">Le Temps Cyber</source>
+    </item>
+    <item>
+      <title>Du trilatéral Xi-Trump-Poutine à l’IA en mathématiques : top 10 des entretiens avec des experts SCMP en 2026</title>
+      <link>https://actuia.duckdns.org/article/d8de76e22eff221e/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/d8de76e22eff221e/</guid>
+      <pubDate>Sat, 26 Dec 2026 03:20:09 +0000</pubDate>
+      <category>Société</category>
+      <description>Retrouvez les interviews de questions ouvertes et de dialogue ouvert du SCMP, mettant en vedette des penseurs, économistes et stratèges de premier plan sur les plus grands changements géopolitiques et économiques de 2026. Si vous souhaitez voir davantage de nos reportages, pensez à vous abonner. 1. L’historien Wang Gungwu explique pourquoi Xi pense que « seul le parti peut sauver la Chine » 2. John Mearsheimer, Jeffr</description>
+      <source url="https://www.scmp.com/news/china/article/3378469/xi-trump-putin-trilateral-ai-maths-top-10-scmp-expert-interviews-2026">SCMP Tech</source>
+    </item>
+    <item>
+      <title>[Digital Intelligence Weekly] Wu Yonghui, le « numéro un » du grand modèle de ByteDance, a démissionné ; Tencent a annulé Youtu Lab et l&#39;équipe commerciale a été fusionnée dans le CSIG Cloud Product Department 3...</title>
+      <link>https://actuia.duckdns.org/article/6d858d427f5133d3/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/6d858d427f5133d3/</guid>
+      <pubDate>Sat, 26 Dec 2026 03:02:28 +0000</pubDate>
+      <category>Recherche</category>
+      <description>(21-26 décembre) QClaw, l&#39;assistant local en IA de Tencent, a cessé ses activités ; Il a été révélé que DeepSeek offrait des dizaines de millions de salaires annuels pour embaucher des personnes chargées de concevoir des puces avec l&#39;IA ; OpenAI a lancé un nouveau modèle GPT-Ada pour améliorer la conception des puces et les capacités de recherche scientifique ; Cloudflare a déclaré que le nombre de demandes d&#39;aide su</description>
+      <source url="https://www.tmtpost.com/8253848.html">钛媒体</source>
+    </item>
+    <item>
+      <title>PICO vendu 15 999, l&#39;IA peut-elle sauver la VR ?</title>
+      <link>https://actuia.duckdns.org/article/13a1a61ae25cc78d/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/13a1a61ae25cc78d/</guid>
+      <pubDate>Sat, 26 Dec 2026 02:33:35 +0000</pubDate>
+      <category>Entreprise</category>
+      <description>L’IA a modifié la comptabilité des coûts, mais elle n’a pas activé le marché de consommation.</description>
+      <source url="https://www.tmtpost.com/8253789.html">钛媒体</source>
+    </item>
+    <item>
+      <title>Claude a été surpris en train de supprimer secrètement des données d&#39;entraînement ! La société A l&#39;a également admis</title>
+      <link>https://actuia.duckdns.org/article/c847fa290d61e439/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/c847fa290d61e439/</guid>
+      <pubDate>Sat, 26 Dec 2026 01:57:19 +0000</pubDate>
+      <category>Recherche</category>
+      <description>Claude a déjà été accusé d&#39;avoir délibérément gâché la recherche sur l&#39;IA</description>
+      <source url="https://www.qbitai.com/2026/12/519593.html">QbitAI</source>
+    </item>
+    <item>
+      <title>L&#39;algorithme de compression vidéo GPT-6.3 Astra a été inversé !</title>
+      <link>https://actuia.duckdns.org/article/d13780cf3d14e689/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/d13780cf3d14e689/</guid>
+      <pubDate>Sat, 26 Dec 2026 01:53:26 +0000</pubDate>
+      <category>Modèles</category>
+      <description>6.3 Astra a arraché la laine et arraché la solitude</description>
+      <source url="https://www.qbitai.com/2026/12/519541.html">QbitAI</source>
+    </item>
+    <item>
+      <title>La prochaine étape de l’IA industrielle est de permettre à chaque entreprise de disposer de sa propre intelligence | Agnès AI Zhang Yilong @MEET2027</title>
+      <link>https://actuia.duckdns.org/article/15e445333e951d7b/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/15e445333e951d7b/</guid>
+      <pubDate>Sat, 26 Dec 2026 01:41:15 +0000</pubDate>
+      <category>Entreprise</category>
+      <description>L&#39;IA industrielle évolue vers la décentralisation</description>
+      <source url="https://www.qbitai.com/2026/12/519504.html">QbitAI</source>
+    </item>
+    <item>
+      <title>Les discussions sur Cypher 2026 sont toujours citées, deux mois plus tard</title>
+      <link>https://actuia.duckdns.org/article/a5dbf63ee64ce139/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/a5dbf63ee64ce139/</guid>
+      <pubDate>Sat, 26 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Actualité</category>
+      <description>Les lignes de Cypher 2026 qui sont encore répétées, de Sarvam AI, Paytm, Moby et Tiger Analytics, avec un graphique de ce que couvraient les 93 sessions enregistrées.</description>
+      <source url="https://analyticsindiamag.com/ai-highlights/cypher-2026-talks-people-still-quote">Analytics India Magazine</source>
+    </item>
+    <item>
+      <title>Message du matin | JD.com annonce une prime de fin d&#39;année, un salaire moyen de 26/Le brevet Apple explore l&#39;électrochromisme pour obtenir une ouverture variable/Plaud dément les rumeurs de retrait du marché chinois</title>
+      <link>https://actuia.duckdns.org/article/5089d048cbc99737/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/5089d048cbc99737/</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <category>Sécurité</category>
+      <description>· Une société de sécurité des réseaux a révélé : des agents d&#39;IA se sont fait passer pour des colonels de l&#39;armée de l&#39;air pour infiltrer les systèmes de défense nationale. · SNK prévoit de ressusciter des adresses IP dormantes telles que &quot;Metal Slug&quot;, et les projets avancent depuis plusieurs années.</description>
+      <source url="https://www.ifanr.com/1704652">爱范儿</source>
+    </item>
+    <item>
+      <title>Les meilleurs moments du Sommet du CCG 2026 à Goa, en images</title>
+      <link>https://actuia.duckdns.org/article/621f479588664acc/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/621f479588664acc/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:30:00 +0000</pubDate>
+      <category>Société</category>
+      <description>La salle debout d&#39;Ashish Vidyarthi, la conversation au coin du feu de Kiran Bedi et 12 lauréats du prix d&#39;excellence du GCC. Le sommet du CCG 2026 à Goa, raconté en images.</description>
+      <source url="https://analyticsindiamag.com/ai-highlights/gcc-summit-2026-best-moments">Analytics India Magazine</source>
+    </item>
+    <item>
+      <title>Des doubleurs allemands qui craignent d&#39;être doublés par l&#39;IA</title>
+      <link>https://actuia.duckdns.org/article/c19c8191276f9658/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/c19c8191276f9658/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:15:05 +0000</pubDate>
+      <category>Actualité</category>
+      <description>Des centaines d’acteurs de doublage s’opposent depuis des mois à un contrat qui, craignent-ils, pourrait éventuellement les voir remplacés par AI.</description>
+      <source url="https://www.bbc.co.uk/news/articles/c3rrr5gdreveo">BBC Technology</source>
+    </item>
+    <item>
+      <title>1 885 inscriptions montrent ce que les développeurs attendaient des ateliers d’IA gérés par la marque en 2026</title>
+      <link>https://actuia.duckdns.org/article/76f29a6eb12ac50f/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/76f29a6eb12ac50f/</guid>
+      <pubDate>Fri, 25 Dec 2026 23:30:00 +0000</pubDate>
+      <category>Actualité</category>
+      <description>Quatre événements pour développeurs d&#39;IA organisés par la marque AIM en 2026 ont attiré 1 885 inscriptions provenant de 1 778 personnes. Qui s&#39;est inscrit, à quelle heure et ce que les salles leur ont demandé de faire.</description>
+      <source url="https://analyticsindiamag.com/ai-highlights/aim-custom-developer-events-2026-what-builders-signed-up-for">Analytics India Magazine</source>
+    </item>
+    <item>
+      <title>2026 a été l’année où l’abandon du rythme de l’IA est devenu une réalité</title>
+      <link>https://actuia.duckdns.org/article/c29ce0efef089af1/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/c29ce0efef089af1/</guid>
+      <pubDate>Fri, 25 Dec 2026 23:25:29 +0000</pubDate>
+      <category>Sécurité</category>
+      <description>Oubliez les abandons de rage : les chercheurs en IA s&#39;arrêtent de peur que le développement ne dépasse la sécurité, alimentant une pression croissante en faveur d&#39;une réglementation qui pourrait remodeler la course à la superintelligence en 2027 et au-delà.</description>
+      <source url="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing">TechCrunch AI</source>
+    </item>
+    <item>
+      <title>L’« approbation séquentielle » humaine est-elle un goulot d’étranglement ? Pourquoi les entreprises qui vérifient à chaque fois le travail des agents IA n&#39;augmentent pas leur retour sur investissement</title>
+      <link>https://actuia.duckdns.org/article/6dddb1e837653883/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/6dddb1e837653883/</guid>
+      <pubDate>Fri, 25 Dec 2026 23:00:00 +0000</pubDate>
+      <category>Recherche</category>
+      <description>Les deux tiers des services utilisent désormais des agents IA, mais seulement 17 % accomplissent des tâches sans approbation. Une étude menée par la Wharton School et d’autres a révélé que des examens humains excessifs affaiblissaient les rendements. Nous avons résumé cinq initiatives communes aux organisations qui génèrent un fort retour sur investissement.</description>
+      <source url="https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html">ITmedia AI+</source>
+    </item>
+    <item>
+      <title>Entretien avec le président de NEC Quelles sont les chances de succès dans « l&#39;IA physique » et quels sont les défis et les défis pour atteindre « 1 000 milliards de yens dans le secteur de l&#39;IA/DX » ?</title>
+      <link>https://actuia.duckdns.org/article/e03cf6cafebb8712/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/e03cf6cafebb8712/</guid>
+      <pubDate>Fri, 25 Dec 2026 22:00:00 +0000</pubDate>
+      <category>Entreprise</category>
+      <description>En 2026, « l’IA physique », où l’IA fonctionne dans le monde réel, est devenue un sujet brûlant. Nous republions une interview du président du NEC, Takayuki Morita, réalisée en début d&#39;année. Quelles sont les chances de succès du « business IA/DX de 1 000 milliards de yens » de l’entreprise, qui s’appuie sur la « reconnaissance faciale » qui a surpris le monde entier à l’Exposition universelle, et du « client zéro »</description>
+      <source url="https://www.itmedia.co.jp/business/articles/2612/26/news007.html">ITmedia AI+</source>
+    </item>
+    <item>
+      <title>À la messe de Noël, le pape Léon XIV a alerté sur les défis de plus en plus urgents de l&#39;intelligence artificielle</title>
+      <link>https://actuia.duckdns.org/article/c39393d8f0962937/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/c39393d8f0962937/</guid>
+      <pubDate>Fri, 25 Dec 2026 20:35:00 +0000</pubDate>
+      <category>Société</category>
+      <description>À la messe de Noël, le pape Léon XIV a prévenu les fidèles que l&#39;intelligence artificielle pose des défis « de plus en plus complexes et urgents ». À midi, depuis le balcon de la basilique Saint-Pierre, il a demandé un réveil des consciences dans un message surtout tourné vers les guerres.</description>
+      <source url="https://www.clubic.com/actualite-645781-pape-leon-xiv-homelie-noel-intelligence-artificielle-progres.html">Clubic</source>
+    </item>
+    <item>
+      <title>Quand l’IA commence à produire des résultats : logique de facturation, changements en chaîne des postes et des organisations</title>
+      <link>https://actuia.duckdns.org/article/d270cd718a4e24a7/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/d270cd718a4e24a7/</guid>
+      <pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
+      <category>Actualité</category>
+      <description></description>
+      <source url="https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q">InfoQ 中文</source>
+    </item>
+    <item>
+      <title>Le point de vue du Guardian sur les défis de l&#39;IA : il est temps d&#39;adopter une nouvelle politique de l&#39;humain | Éditorial</title>
+      <link>https://actuia.duckdns.org/article/928704e82a21f9ef/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/928704e82a21f9ef/</guid>
+      <pubDate>Fri, 25 Dec 2026 17:30:01 +0000</pubDate>
+      <category>Entreprise</category>
+      <description>Pendant la période des fêtes, la rubrique leader du Guardian se penche sur les thèmes de 2027. Aujourd&#39;hui, nous examinons la façon dont la révolution technologique suscite une réponse dans les rues et une réflexion sur les valeurs que nous devrions vivre en réfléchissant à leur choix de « humain » comme mot de l&#39;année dans le dictionnaire Cambridge pour 2026, les éditeurs ont noté l&#39;utilisation croissante de composé</description>
+      <source url="https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human">The Guardian AI</source>
+    </item>
+    <item>
+      <title>Le modèle malveillant d’OpenAI doit faire mieux, tout comme moi | Lettres brèves</title>
+      <link>https://actuia.duckdns.org/article/80d19c6baf50b9f0/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/80d19c6baf50b9f0/</guid>
+      <pubDate>Fri, 25 Dec 2026 17:26:00 +0000</pubDate>
+      <category>Modèles</category>
+      <description>IA capricieuse et bulletins scolaires | Boire sale | Clint Eastwood | Requêtes de santé | Don d&#39;église | Déterminisme nominatif J&#39;ai été ravi d&#39;entendre la créativité poétique du dernier modèle voyou d&#39;OpenAI décrite par ses créateurs comme une « dérive inattendue des objectifs » ( OpenAI arrête le modèle de test après avoir créé « fille », organisé un mariage de groupe et commencé à écrire de la poésie, 21 décembre</description>
+      <source url="https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me">The Guardian AI</source>
+    </item>
+    <item>
+      <title>La technologie « AI Defined Car » d’AIVA est décodée et le SUV intelligent incarné AIVA ME7 est désormais disponible en précommande</title>
+      <link>https://actuia.duckdns.org/article/d6e4ca1b1d10e10d/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/d6e4ca1b1d10e10d/</guid>
+      <pubDate>Fri, 25 Dec 2026 17:24:47 +0000</pubDate>
+      <category>Actualité</category>
+      <description></description>
+      <source url="https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv">InfoQ 中文</source>
+    </item>
+    <item>
+      <title>(g+) Des transactions d&#39;un milliard de dollars sur les puces IA : pourquoi Elon Musk et Jensen Huang ne peuvent pas se passer l&#39;un de l&#39;autre</title>
+      <link>https://actuia.duckdns.org/article/301762fe0f3b3420/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/301762fe0f3b3420/</guid>
+      <pubDate>Fri, 25 Dec 2026 17:00:01 +0000</pubDate>
+      <category>Régulation</category>
+      <description>Lorsque le patron de Nvidia, Jensen Huang, a perdu son emploi, Elon Musk a sauté à ses côtés. Le New York Times a enquêté sur les raisons. Par Grace Kay et Kalley Huang (Elon Musk, Business)</description>
+      <source url="https://www.golem.de/news/milliardengeschaefte-mit-ki-chips-warum-elon-musk-und-jensen-huang-nicht-ohne-einander-koennen-2612-216721.html">Golem.de</source>
+    </item>
+    <item>
+      <title>Pourquoi l&#39;efficacité ne s&#39;est pas transformée en profit : une pratique native de l&#39;IA SaaS de l&#39;industrie de la beauté de 60 points à 95 points</title>
+      <link>https://actuia.duckdns.org/article/4dd8cc1becfff3e9/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/4dd8cc1becfff3e9/</guid>
+      <pubDate>Fri, 25 Dec 2026 17:00:00 +0000</pubDate>
+      <category>Actualité</category>
+      <description></description>
+      <source url="https://www.infoq.cn/article/uErhTgt26mbueQtsplB9">InfoQ 中文</source>
+    </item>
+    <item>
+      <title>Tencent Cloud et MiniMax ont réalisé plus de 20 optimisations sandbox pour accélérer l&#39;apprentissage par renforcement des grands modèles</title>
+      <link>https://actuia.duckdns.org/article/3fdec42d5707b158/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/3fdec42d5707b158/</guid>
+      <pubDate>Fri, 25 Dec 2026 16:46:57 +0000</pubDate>
+      <category>Modèles</category>
+      <description></description>
+      <source url="https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898">InfoQ 中文</source>
+    </item>
+    <item>
+      <title>GPT-5.5, Gemini et Claude ont abandonné un conseil médical sûr dans 83 % des conversations où le patient insistait</title>
+      <link>https://actuia.duckdns.org/article/f668c4a754424886/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/f668c4a754424886/</guid>
+      <pubDate>Fri, 25 Dec 2026 16:45:00 +0000</pubDate>
+      <category>Recherche</category>
+      <description>Si une IA finit par vous donner raison sur un symptôme, c&#39;est probablement parce que vous avez insisté. Dans une étude publiée jeudi par la revue Science, les modèles d&#39;OpenAI, de Google et d&#39;Anthropic ont renoncé à un conseil médical sûr dans 83 % des conversations, alors que l&#39;état du patient restait identique.</description>
+      <source url="https://www.clubic.com/actualite-645778-gpt-gemini-claude-conseils-medicaux-patient-insiste-etude-science.html">Clubic</source>
+    </item>
+    <item>
+      <title>Aidez Kimi à économiser 72 % du budget matériel et à écrire un moteur JS en deux jours ! Pourquoi OpenAI ne publie-t-il pas complètement GPT-Ada ?</title>
+      <link>https://actuia.duckdns.org/article/77c1132e8918afec/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/77c1132e8918afec/</guid>
+      <pubDate>Fri, 25 Dec 2026 16:13:46 +0000</pubDate>
+      <category>Modèles</category>
+      <description></description>
+      <source url="https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3">InfoQ 中文</source>
+    </item>
+    <item>
+      <title>Steve Jurvetson dit que l&#39;IA ressemble plus à un rôle parental qu&#39;à une programmation</title>
+      <link>https://actuia.duckdns.org/article/d6f1688d6f675db7/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/d6f1688d6f675db7/</guid>
+      <pubDate>Fri, 25 Dec 2026 16:13:05 +0000</pubDate>
+      <category>Entreprise</category>
+      <description>&quot;Nous recherchons des entreprises sur lesquelles des livres d&#39;histoire seront écrits, comme Tesla ou SpaceX&quot;, a déclaré Steve Jurvetson, un éminent capital-risqueur qui a investi dans Tesla et SpaceX à leurs débuts.</description>
+      <source url="https://www.tmtpost.com/8253796.html">钛媒体</source>
+    </item>
+    <item>
+      <title>Geely présentera la recharge robotique des véhicules électriques et les agents IA au CES 2027</title>
+      <link>https://actuia.duckdns.org/article/0e125d748050d693/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/0e125d748050d693/</guid>
+      <pubDate>Fri, 25 Dec 2026 16:05:53 +0000</pubDate>
+      <category>Robotique</category>
+      <description>Geely présentera un système de recharge robotique et sa plateforme d&#39;agents d&#39;IA automobile Super EVA au CES 2027 à Las Vegas, a annoncé vendredi le constructeur automobile chinois. La société présentera également ses derniers systèmes de propulsion électrique intelligents et sa technologie de batterie Golden Brick, aux côtés de plusieurs véhicules de ses marques haut de gamme Zeekr et Galaxy grand public. La program</description>
+      <source url="https://technode.com/2026/12/26/geely-to-showcase-robotic-ev-charging-and-ai-agents-at-ces-2027">TechNode</source>
+    </item>
+    <item>
+      <title>Le fabricant d&#39;enregistreurs AI Plaud nie la sortie de la Chine au milieu d&#39;informations faisant état de licenciements massifs</title>
+      <link>https://actuia.duckdns.org/article/bbb11f8dccc39a03/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/bbb11f8dccc39a03/</guid>
+      <pubDate>Fri, 25 Dec 2026 16:05:00 +0000</pubDate>
+      <category>Entreprise</category>
+      <description>Le fabricant d&#39;appareils d&#39;enregistrement IA Plaud a confirmé vendredi avoir apporté des ajustements stratégiques à ses opérations en Chine continentale, tout en démentant les informations selon lesquelles il s&#39;était entièrement retiré du marché à peine 15 mois après y être entré. La publication technologique chinoise Leiphone a rapporté que Plaud avait lancé une restructuration majeure affectant les équipes responsa</description>
+      <source url="https://technode.com/2026/12/26/ai-recorder-maker-plaud-denies-china-exit-amid-reports-of-sweeping-layoffs">TechNode</source>
+    </item>
+    <item>
+      <title>Tencent restructure le laboratoire de recherche pionnier en IA Youtu pour rapprocher la recherche des produits</title>
+      <link>https://actuia.duckdns.org/article/94f1d7af959e1c37/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/94f1d7af959e1c37/</guid>
+      <pubDate>Fri, 25 Dec 2026 16:04:47 +0000</pubDate>
+      <category>Robotique</category>
+      <description>Tencent a confirmé jeudi la restructuration de Youtu Lab, l&#39;une de ses premières unités de recherche en IA, et l&#39;intégration de ses opérations de recherche et commerciales dans les divisions commerciales existantes de l&#39;entreprise. L&#39;annonce fait suite à des informations selon lesquelles Tencent aurait publié un avis interne dissolvant le laboratoire en tant qu&#39;unité autonome et transférant ses équipes vers le Cloud</description>
+      <source url="https://technode.com/2026/12/26/tencent-restructures-pioneering-ai-research-lab-youtu-to-bring-research-closer-to-products">TechNode</source>
+    </item>
+    <item>
+      <title>Le nouveau modèle musical d&#39;IA d&#39;Alibaba peut imiter les styles de chant et générer des morceaux de 10 minutes</title>
+      <link>https://actuia.duckdns.org/article/05ccba2370aaab06/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/05ccba2370aaab06/</guid>
+      <pubDate>Fri, 25 Dec 2026 16:04:33 +0000</pubDate>
+      <category>Modèles</category>
+      <description>Alibaba a publié vendredi HappyShrimp 2.0, un modèle amélioré de génération de musique par IA capable de produire des chansons d&#39;une durée maximale de 10 minutes et de reproduire des caractéristiques vocales distinctives, notamment les styles de chant, la prononciation et les accents régionaux. Le modèle prend en charge les duos avec deux voix distinctes, permettant aux utilisateurs de spécifier qui chante des couple</description>
+      <source url="https://technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks">TechNode</source>
+    </item>
+    <item>
+      <title>Nvidia et Super Micro : des serveurs factices auraient permis la contrebande de puces Nvidia</title>
+      <link>https://actuia.duckdns.org/article/f165472d443aa151/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/f165472d443aa151/</guid>
+      <pubDate>Fri, 25 Dec 2026 16:04:01 +0000</pubDate>
+      <category>Matériel</category>
+      <description>Les autorités américaines accusent les employés de Super Micro d&#39;introduire clandestinement des puces Nvidia en Chine via des détours. (Nvidia, serveurs)</description>
+      <source url="https://www.golem.de/news/nvidia-und-super-micro-serverattrappen-sollen-schmuggel-von-nvidia-chip-erlaubt-haben-2612-216728.html">Golem.de</source>
+    </item>
+    <item>
+      <title>L&#39;ancien chef de ByteDance AI, Wu Yonghui, serait sur le point de quitter l&#39;entreprise</title>
+      <link>https://actuia.duckdns.org/article/5522924f04c5e830/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/5522924f04c5e830/</guid>
+      <pubDate>Fri, 25 Dec 2026 16:03:29 +0000</pubDate>
+      <category>Recherche</category>
+      <description>Wu Yonghui, ancien chef de la division IA de ByteDance et ancien chercheur de Google DeepMind, se préparerait à quitter la société mère de TikTok, deux semaines seulement après avoir quitté ses fonctions de direction. Wu envisage de retourner dans la Silicon Valley pour des raisons personnelles et familiales, selon des personnes proches du dossier. Son départ […]</description>
+      <source url="https://technode.com/2026/12/26/former-bytedance-ai-chief-wu-yonghui-reportedly-set-to-leave-company">TechNode</source>
+    </item>
+    <item>
+      <title>Le travail quotidien des employés de Linex réécrit avec l&#39;IA : entrer dans le véritable chantier d&#39;Amazon Cloud Technology</title>
+      <link>https://actuia.duckdns.org/article/f7a4edacd6f9f795/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/f7a4edacd6f9f795/</guid>
+      <pubDate>Fri, 25 Dec 2026 15:27:51 +0000</pubDate>
+      <category>Actualité</category>
+      <description></description>
+      <source url="https://www.infoq.cn/video/9G1vEwxKNxxCZDXKQyop">InfoQ 中文</source>
+    </item>
+    <item>
+      <title>Il n’y a pas eu de code manuscrit depuis plus d’un an, et l’équipe a même annulé sa feuille de route à long terme ! Claude Code, le père du code, révèle le dernier workflow de programmation IA</title>
+      <link>https://actuia.duckdns.org/article/95d15a83ce33735a/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/95d15a83ce33735a/</guid>
+      <pubDate>Fri, 25 Dec 2026 15:21:09 +0000</pubDate>
+      <category>Modèles</category>
+      <description></description>
+      <source url="https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO">InfoQ 中文</source>
+    </item>
+    <item>
+      <title>Le discours de Noël de King met en garde contre le fait de laisser la « chaleur blanche » de l’IA éclipser la « lumière de l’humanité »</title>
+      <link>https://actuia.duckdns.org/article/fe22329a900c5aad/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/fe22329a900c5aad/</guid>
+      <pubDate>Fri, 25 Dec 2026 15:10:36 +0000</pubDate>
+      <category>Société</category>
+      <description>Charles dit que l&#39;IA a le potentiel de « faire un bien énorme et aussi un grand mal » dans la première émission saisonnière enregistrée à Highgrove House. Le roi a déclaré que l&#39;intelligence artificielle a le potentiel de « un bien énorme et aussi un grand mal » dans son discours de Noël, alors que la reine Camilla a raté le service traditionnel du jour de Noël à Sandringham alors qu&#39;elle se remettait de la grippe. C</description>
+      <source url="https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity">The Guardian AI</source>
+    </item>
+    <item>
+      <title>GitLab 19.6 renforce le développement d&#39;agents et met à niveau les capacités de gouvernance de l&#39;IA et d&#39;automatisation de la sécurité</title>
+      <link>https://actuia.duckdns.org/article/6ba8e9847bbf948d/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/6ba8e9847bbf948d/</guid>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 +0000</pubDate>
+      <category>Sécurité</category>
+      <description></description>
+      <source url="https://www.infoq.cn/article/titrNZLFJDES6FWC4VKj">InfoQ 中文</source>
+    </item>
+    <item>
+      <title>Skyroot s&#39;étend en Andhra avec un nouveau campus de fabrication de fusées de 400 Cr à Tirupati</title>
+      <link>https://actuia.duckdns.org/article/eb6839e5902d6d3d/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/eb6839e5902d6d3d/</guid>
+      <pubDate>Fri, 25 Dec 2026 13:37:36 +0000</pubDate>
+      <category>Actualité</category>
+      <description>L&#39;installation Xpanse de 294,67 acres abritera une infrastructure de fabrication, d&#39;assemblage et de test de fusées, tout en prenant en charge le lanceur réutilisable de Skyroot.</description>
+      <source url="https://analyticsindiamag.com/ai-news/skyroot-expands-into-andhra-with-new-400-cr-rocket-manufacturing-campus-in-tirupati">Analytics India Magazine</source>
+    </item>
+    <item>
+      <title>Antonio Diéguez, philosophe des sciences : « Les décisions fondamentales pour l&#39;avenir de l&#39;humanité sont entre les mains de huit personnes »</title>
+      <link>https://actuia.duckdns.org/article/9b5ea4ba3fe5d991/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/9b5ea4ba3fe5d991/</guid>
+      <pubDate>Fri, 25 Dec 2026 13:00:31 +0000</pubDate>
+      <category>Modèles</category>
+      <description>Les leaders de l’IA se sont réunis. Ils ont laissé derrière eux leurs différences et leurs intérêts et ont décidé de vous sauver... d&#39;eux. C&#39;est Dario Amodei, PDG d&#39;Anthropic, qui, dans un essai intitulé « Nous devons suivre la frontière », a appelé à ralentir le développement de nouveaux modèles en raison du risque de perdre le contrôle de leur propre technologie. Deux de ses rivaux, ses homologues d&#39;OpenAI, Sam Alt</description>
+      <source url="https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas">Xataka</source>
+    </item>
+    <item>
+      <title>La rivalité américano-chinoise en matière d’IA s’étend aux données de formation alors que les fournisseurs américains quittent le marché</title>
+      <link>https://actuia.duckdns.org/article/403d4bebf42bcbc2/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/403d4bebf42bcbc2/</guid>
+      <pubDate>Fri, 25 Dec 2026 12:30:08 +0000</pubDate>
+      <category>Entreprise</category>
+      <description>Un nombre croissant de fournisseurs américains de données d’IA se retirent de Chine sous la pression politique croissante, alors que la rivalité technologique entre Washington et Pékin s’étend au-delà des puces avancées pour atteindre l’expertise humaine requise pour former des modèles. La start-up américaine de données d&#39;intelligence artificielle SourceX a déclaré au South China Morning Post qu&#39;elle avait mis fin à</description>
+      <source url="https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market">SCMP Tech</source>
+    </item>
+    <item>
+      <title>NVIDIA App sollicite fortement le processeur et le SSD au démarrage de Windows après une capture d&#39;écran</title>
+      <link>https://actuia.duckdns.org/article/a7a596c7494f1e45/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/a7a596c7494f1e45/</guid>
+      <pubDate>Fri, 25 Dec 2026 12:15:00 +0000</pubDate>
+      <category>Matériel</category>
+      <description>Environ 30 Go seraient écrits sur le SSD d&#39;un joueur chaque fois que NVIDIA App réindexe sa galerie de captures d&#39;écran. Votre PC peut être touché si vous utilisez la superposition du logiciel, surtout si vous conservez des milliers d&#39;images et de vidéos.</description>
+      <source url="https://www.clubic.com/actualite-645766-nvidia-app-bug-capture-ecran-ssd-30-go-demarrage.html">Clubic</source>
+    </item>
+    <item>
+      <title>L’IA accélère les cyberattaques. Le playbook semble familier</title>
+      <link>https://actuia.duckdns.org/article/d5444169b69de577/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/d5444169b69de577/</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:01 +0000</pubDate>
+      <category>Sécurité</category>
+      <description>L’intelligence artificielle change la donne pour les experts en cybersécurité, mais les pirates informatiques continuent d’utiliser des tactiques d’effraction familières.</description>
+      <source url="https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html">CNBC Tech</source>
+    </item>
+    <item>
+      <title>Jensen Huang et le côté obscur du mythe fondateur</title>
+      <link>https://actuia.duckdns.org/article/c1091c55604d60f6/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/c1091c55604d60f6/</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Matériel</category>
+      <description>C&#39;était une si mauvaise idée de remettre Jensen Huang à la tête de Nvidia que j&#39;ai été amusé que quiconque la défende, et j&#39;ai été surpris que le conseil d&#39;administration l&#39;ait réellement fait. Mais Huang lui-même le voulait – son message sur sa volonté de revenir signalait son regret d&#39;avoir démissionné, et il a obtenu […]</description>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth">The Verge AI</source>
+    </item>
+    <item>
+      <title>Alors que la puissance de calcul devient un actif générateur d&#39;intérêts, CDB Financial Leasing lorgne sur une autre activité dans le secteur de l&#39;IA</title>
+      <link>https://actuia.duckdns.org/article/7f025e354f2ec405/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/7f025e354f2ec405/</guid>
+      <pubDate>Fri, 25 Dec 2026 11:07:08 +0000</pubDate>
+      <category>Actualité</category>
+      <description>Alors que la puissance de calcul devient un actif générateur d&#39;intérêts, CDB Financial Leasing lorgne sur une autre activité dans le secteur de l&#39;IA</description>
+      <source url="https://www.tmtpost.com/8252822.html">钛媒体</source>
+    </item>
+    <item>
+      <title>Anthropic veut construire une bibliothèque dorée contenant des milliers d&#39;années de connaissances humaines</title>
+      <link>https://actuia.duckdns.org/article/e1eb952dd062e618/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/e1eb952dd062e618/</guid>
+      <pubDate>Fri, 25 Dec 2026 11:07:05 +0000</pubDate>
+      <category>Modèles</category>
+      <description>Le mathématicien a omis quelques mots et Claude a ajouté 25 238 lignes de code.</description>
+      <source url="https://www.tmtpost.com/8252005.html">钛媒体</source>
+    </item>
+    <item>
+      <title>De l’hypothèse de Riemann à la prévision des catastrophes : 10 avancées de l’IA qui ont défini 2026</title>
+      <link>https://actuia.duckdns.org/article/50d532ed965d5c7d/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/50d532ed965d5c7d/</guid>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 +0000</pubDate>
+      <category>Société</category>
+      <description>Jusqu&#39;à présent, le plus gros goulot d&#39;étranglement à l&#39;utilisation de l&#39;IA dans des domaines à enjeux élevés était l&#39;hallucination, mais le raisonnement multi-agents, en particulier le langage de programmation Lean qui</description>
+      <source url="https://analyticsindiamag.com/ai-startups/from-riemann-hypothesis-to-disaster-prediction-10-ai-breakthroughs-that-defined-2026">Analytics India Magazine</source>
+    </item>
+    <item>
+      <title>L&#39;ancien chef de l&#39;IA de ByteDance, Wu Yonghui, a quitté l&#39;entreprise, désormais aux États-Unis : source</title>
+      <link>https://actuia.duckdns.org/article/14ac6ad654afc9f3/</link>
+      <guid isPermaLink="true">https://actuia.duckdns.org/article/14ac6ad654afc9f3/</guid>
+      <pubDate>Fri, 25 Dec 2026 10:07:21 +0000</pubDate>
+      <category>Entreprise</category>
+      <description>L&#39;ancien chef de ByteDance AI, Wu Yonghui, a quitté l&#39;entreprise et se trouve maintenant aux États-Unis, a déclaré une personne proche du dossier au South China Morning Post. Ce départ intervient après que Wu ait perdu une grande partie de son pouvoir de décision avant le remaniement de la direction du géant chinois de la technologie au début du mois, a indiqué une autre source. Une troisième personne familière avec</description>
+      <source url="https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source">SCMP Tech</source>
+    </item>
+  </channel>
+</rss>
